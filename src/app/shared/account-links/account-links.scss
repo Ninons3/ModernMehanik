@@ -1,0 +1,14 @@
+div {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+a:first-child {
+  color: #222732;
+  text-decoration: none;
+}
+@media (max-width: 550px) {
+  a:last-child {
+    display: none;
+  }
+}

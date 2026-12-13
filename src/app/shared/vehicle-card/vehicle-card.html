@@ -1,0 +1,11 @@
+<mat-card appearance="outlined" class="panel">
+  <small>
+    <fa-icon [icon]="faCarSide" />
+    MOJE VOZILO
+  </small>
+  <h2>{{ title() }}</h2>
+  <p>Registracija: {{ plate() }}</p>
+  <p>Letnik: {{ year() }}</p>
+  <p>Kilometri: {{ km() }} km</p>
+  <a mat-stroked-button routerLink="/rezervacija">Rezerviraj servis</a>
+</mat-card>

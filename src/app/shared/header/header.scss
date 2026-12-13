@@ -1,0 +1,40 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px max(4%, (100% - 1200px)/2);
+  background: white;
+  border-bottom: 1px solid #e6e8ed;
+}
+.brand {
+  font-size: 22px;
+  font-weight: 850;
+  font-style: italic;
+  letter-spacing: -1.1px;
+  color: #171b23;
+  text-decoration: none;
+}
+span,
+fa-icon {
+  color: var(--accent);
+}
+@media (max-width: 1090px) {
+  header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-block: 12px;
+  }
+  app-header-nav {
+    order: 3;
+    width: 100%;
+  }
+}
+@media (max-width: 460px) {
+  .brand {
+    font-size: 18px;
+  }
+  header {
+    gap: 8px;
+  }
+}

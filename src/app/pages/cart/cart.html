@@ -1,0 +1,14 @@
+<app-page-heading title="Košarica" description="Statični prikaz naročila." />
+<div class="two">
+  <article class="panel">
+    <h2>Oljni filter</h2>
+    <p>Količina: 1 · 12,90 €</p>
+    <button mat-stroked-button type="button">Odstrani</button>
+  </article>
+  <form (submit)="$event.preventDefault()" class="panel">
+    <h2>Skupaj: 12,90 €</h2>
+    <app-form-field label="Ime in priimek" />
+    <app-form-field label="Naslov dostave" />
+    <button type="button" mat-flat-button>Oddaj naročilo</button>
+  </form>
+</div>

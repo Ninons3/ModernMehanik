@@ -1,0 +1,6 @@
+{
+  "singleQuote": true,
+  "printWidth": 95,
+  "htmlWhitespaceSensitivity": "ignore",
+  "overrides": [{ "files": "*.html", "options": { "parser": "angular" } }]
+}

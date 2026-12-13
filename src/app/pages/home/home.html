@@ -1,0 +1,41 @@
+<section class="hero">
+  <p class="eyebrow">Avtoservis · Ptuj</p>
+  <h1>
+    Manj skrbi.
+    <br />
+    Več kilometrov.
+  </h1>
+  <p>Rezervirajte servis, poiščite rezervne dele in spremljajte stanje svojih vozil.</p>
+  <a mat-flat-button routerLink="/rezervacija">
+    <fa-icon [icon]="faCalendarCheck" />
+    Rezerviraj termin
+  </a>
+  <a class="more" routerLink="/servisi">
+    Moji servisi
+    <fa-icon [icon]="faArrowRight" />
+  </a>
+</section>
+<h2>Kako vam lahko pomagamo?</h2>
+<div class="grid">
+  <app-feature-card
+    [icon]="faScrewdriverWrench"
+    title="Servis vozila"
+    description="Izberite storitev in predlagajte termin obiska delavnice."
+    path="/rezervacija"
+    action="Izberi termin"
+  />
+  <app-feature-card
+    [icon]="faBoxOpen"
+    title="Rezervni deli"
+    description="Poiščite filtre, motorna olja in dele za zavore."
+    path="/trgovina"
+    action="V trgovino"
+  />
+  <app-feature-card
+    [icon]="faCarSide"
+    title="Moja garaža"
+    description="Dodajte vozilo ali preverite podatke o svojih avtomobilih."
+    path="/vozila"
+    action="Moja vozila"
+  />
+</div>

@@ -1,0 +1,66 @@
+<app-page-heading
+  title="Nadzorna plošča mehanika"
+  description="Demonstracijski prikaz administratorske vloge."
+/>
+<div class="grid">
+  <app-summary-card label="Čakajoče rezervacije" [count]="3" />
+  <app-summary-card label="Servisi v delu" [count]="2" />
+  <app-summary-card label="Naročila delov" [count]="4" />
+</div>
+<section class="panel spaced">
+  <h2>Izbrane rezervacije strank</h2>
+  <div class="scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>Stranka</th>
+          <th>Vozilo</th>
+          <th>Termin</th>
+          <th>Stanje</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Janez Novak (demo)</td>
+          <td>VW Golf</td>
+          <td>2. 12. 2026</td>
+          <td>
+            <select aria-label="Stanje rezervacije">
+              <option>V obdelavi</option>
+              <option>Zaključeno</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Ana Kovač (demo)</td>
+          <td>Clio</td>
+          <td>8. 12. 2026</td>
+          <td>
+            <select aria-label="Stanje rezervacije">
+              <option>Čaka potrditev</option>
+              <option>Potrjeno</option>
+            </select>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <button mat-flat-button type="button">Shrani spremembe</button>
+</section>
+<div class="grid spaced">
+  <section class="panel">
+    <h2>Upravljanje izdelkov</h2>
+    <p>Oljni filter · 12,90 € · 15 kosov na zalogi</p>
+    <button mat-stroked-button type="button">Dodaj izdelek</button>
+  </section>
+  <section class="panel">
+    <h2>Naročila delov</h2>
+    <p>Naročilo #2001 · Motorno olje 5W-30 · 39,90 €</p>
+    <select aria-label="Stanje naročila 2001">
+      <option>Čaka na obdelavo</option>
+      <option>V pripravi</option>
+      <option>Odposlano</option>
+    </select>
+  </section>
+</div>
+<p class="spaced"><a routerLink="/prijava">Odjava (prikaz)</a></p>

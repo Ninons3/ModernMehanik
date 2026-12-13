@@ -1,0 +1,10 @@
+<app-page-heading title="Prijava" description="Dobrodošli nazaj." />
+<form (submit)="$event.preventDefault()" class="panel narrow">
+  <app-form-field label="E-pošta" type="email" placeholder="ime@primer.si" />
+  <app-form-field label="Geslo" type="password" />
+  <button type="button" mat-flat-button>Prijava</button>
+  <p>
+    Še nimate računa?
+    <a routerLink="/registracija">Registracija</a>
+  </p>
+</form>

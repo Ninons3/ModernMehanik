@@ -1,0 +1,8 @@
+<mat-card appearance="outlined" class="panel">
+  <div class="product-art"><fa-icon [icon]="icon()" /></div>
+  <small>{{ category() }}</small>
+  <h2>{{ title() }}</h2>
+  <p>{{ description() }}</p>
+  <strong class="price">{{ price() }} €</strong>
+  <button type="button" mat-flat-button>Dodaj v košarico</button>
+</mat-card>

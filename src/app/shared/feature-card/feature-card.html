@@ -1,0 +1,9 @@
+<mat-card appearance="outlined" class="panel">
+  <span class="symbol"><fa-icon [icon]="icon()" /></span>
+  <h2>{{ title() }}</h2>
+  <p>{{ description() }}</p>
+  <a class="action" [routerLink]="path()">
+    {{ action() }}
+    <fa-icon [icon]="faArrowRight" />
+  </a>
+</mat-card>

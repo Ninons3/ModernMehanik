@@ -1,0 +1,12 @@
+<app-page-heading title="Registracija" description="Ustvarite uporabniški račun." />
+<form (submit)="$event.preventDefault()" class="panel narrow">
+  <app-form-field label="Ime in priimek" />
+  <app-form-field label="E-pošta" type="email" />
+  <app-form-field label="Geslo" type="password" />
+  <app-form-field label="Ponovite geslo" type="password" />
+  <mat-checkbox>Strinjam se s pogoji uporabe.</mat-checkbox>
+  <button type="button" mat-flat-button>Ustvari račun</button>
+  <p>
+    <a routerLink="/prijava">Nazaj na prijavo</a>
+  </p>
+</form>

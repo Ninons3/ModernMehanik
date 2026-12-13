@@ -1,0 +1,39 @@
+<app-page-heading
+  title="Rezervacija servisa"
+  description="Izpolnite podatke za želeni termin."
+/>
+<div class="two">
+  <form (submit)="$event.preventDefault()" class="panel">
+    <h2>Podatki o rezervaciji</h2>
+    <label>
+      Vozilo
+      <select>
+        <option>Volkswagen Golf VII</option>
+        <option>Renault Clio</option>
+      </select>
+    </label>
+    <label>
+      Storitev
+      <select>
+        <option>Redni servis</option>
+        <option>Menjava olja</option>
+        <option>Diagnostika</option>
+        <option>Menjava pnevmatik</option>
+      </select>
+    </label>
+    <app-form-field label="Datum" type="date" />
+    <app-form-field label="Ura" type="time" />
+    <label>
+      Opombe
+      <textarea placeholder="Opišite težavo"></textarea>
+    </label>
+    <button type="button" mat-flat-button>Pošlji rezervacijo</button>
+  </form>
+  <aside class="panel">
+    <h2>Kako poteka?</h2>
+    <p>1. Izberite vozilo in storitev.</p>
+    <p>2. Izberite želeni termin.</p>
+    <p>3. Mehanik potrdi rezervacijo.</p>
+    <small>Obrazec je vizualni osnutek.</small>
+  </aside>
+</div>

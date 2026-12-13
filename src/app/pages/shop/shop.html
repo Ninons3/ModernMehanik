@@ -1,0 +1,48 @@
+<app-page-heading
+  title="Trgovina z rezervnimi deli"
+  description="Poiščite primerne dele za svoje vozilo."
+/>
+<div class="panel filters">
+  <input aria-label="Išči izdelke" placeholder="Išči izdelke" />
+  <select aria-label="Kategorija">
+    <option>Vse kategorije</option>
+    <option>Filtri</option>
+    <option>Zavore</option>
+    <option>Olja</option>
+  </select>
+  <button mat-flat-button type="button">Filtriraj</button>
+  <a routerLink="/kosarica">
+    <fa-icon [icon]="faCartShopping" />
+    Košarica
+  </a>
+</div>
+<div class="grid">
+  <app-product-card
+    [icon]="faFilter"
+    title="Oljni filter"
+    category="Filtri"
+    description="Primer za VW Golf VII"
+    price="12,90"
+  />
+  <app-product-card
+    [icon]="faCompactDisc"
+    title="Zavorne ploščice"
+    category="Zavore"
+    description="Komplet za sprednjo os"
+    price="49,90"
+  />
+  <app-product-card
+    [icon]="faOilCan"
+    title="Motorno olje 5W-30"
+    category="Olja"
+    description="5 litrov"
+    price="39,90"
+  />
+  <app-product-card
+    [icon]="faWind"
+    title="Zračni filter"
+    category="Filtri"
+    description="Nadomestni filter motorja"
+    price="18,90"
+  />
+</div>

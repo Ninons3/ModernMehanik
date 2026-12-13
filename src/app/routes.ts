@@ -1,0 +1,26 @@
+import { Routes } from '@angular/router';
+import { Home } from './pages/home/home';
+import { Booking } from './pages/booking/booking';
+import { Shop } from './pages/shop/shop';
+import { Vehicles } from './pages/vehicles/vehicles';
+import { AddVehicle } from './pages/add-vehicle/add-vehicle';
+import { Services } from './pages/services/services';
+import { Login } from './pages/login/login';
+import { Register } from './pages/register/register';
+import { Admin } from './pages/admin/admin';
+import { Contact } from './pages/contact/contact';
+import { Cart } from './pages/cart/cart';
+export const routes: Routes = [
+  { path: '', component: Home },
+  { path: 'rezervacija', component: Booking },
+  { path: 'trgovina', component: Shop },
+  { path: 'vozila', component: Vehicles },
+  { path: 'dodaj-vozilo', component: AddVehicle },
+  { path: 'servisi', component: Services },
+  { path: 'prijava', component: Login },
+  { path: 'registracija', component: Register },
+  { path: 'admin', component: Admin },
+  { path: 'kontakt', component: Contact },
+  { path: 'kosarica', component: Cart },
+  { path: '**', redirectTo: '' },
+];

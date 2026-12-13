@@ -1,0 +1,10 @@
+<app-page-heading title="Dodaj vozilo" description="Vnesite osnovne podatke avtomobila." />
+<form (submit)="$event.preventDefault()" class="panel narrow">
+  <app-form-field label="Znamka" placeholder="Volkswagen" />
+  <app-form-field label="Model" placeholder="Golf" />
+  <app-form-field label="Letnik" type="number" />
+  <app-form-field label="Registrska oznaka" />
+  <app-form-field label="VIN" />
+  <app-form-field label="Kilometri" type="number" />
+  <button type="button" mat-flat-button>Shrani vozilo</button>
+</form>

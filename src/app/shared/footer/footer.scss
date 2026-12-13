@@ -1,0 +1,21 @@
+footer {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 25px max(4%, (100% - 1200px)/2);
+  background: #111827;
+  color: #cbd5e1;
+}
+
+a {
+  color: white;
+}
+span {
+  margin-right: auto;
+}
+@media (max-width: 600px) {
+  footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

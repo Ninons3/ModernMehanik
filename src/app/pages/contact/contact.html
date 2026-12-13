@@ -1,0 +1,22 @@
+<app-page-heading
+  title="O nas in kontakt"
+  description="ModernMehanik povezuje stranke in avtomehanično delavnico."
+/>
+<div class="two">
+  <article class="panel">
+    <h2>Delavnica Ptuj</h2>
+    <p>Servisna cesta 12, 2250 Ptuj</p>
+    <p>info&#64;modernmehanik.example</p>
+    <p>Pon–pet: 8.00–16.00 (vzorčni podatki)</p>
+    <p>Naslov in kontaktni podatki so izmišljeni za šolski projekt.</p>
+  </article>
+  <form (submit)="$event.preventDefault()" class="panel">
+    <app-form-field label="Ime" />
+    <app-form-field label="E-pošta" type="email" />
+    <label>
+      Sporočilo
+      <textarea></textarea>
+    </label>
+    <button mat-flat-button type="button">Pošlji</button>
+  </form>
+</div>
